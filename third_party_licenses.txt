@@ -1,0 +1,33 @@
+﻿PDFEx Third-Party Licenses
+
+----------------------------------------
+Application Icon
+----------------------------------------
+
+This application uses an icon obtained from Flaticon.
+Icon author:PLANBSTUDIO
+
+Source:https://www.flaticon.com/
+
+License:Flaticon Free License
+
+This icon is used under the Flaticon Free License.
+Copyright remains with the original author.
+
+----------------------------------------
+Third-Party Libraries
+----------------------------------------
+
+PyPDF
+License: BSD-3-Clause
+
+Pillow
+License: HPND
+
+CustomTkinter
+License: MIT
+
+PyInstaller
+License: GPL v2 with Bootloader Exception
+
+----------------------------------------

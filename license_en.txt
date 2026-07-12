@@ -1,0 +1,86 @@
+PDFEx End User License Agreement (EULA)
+
+Version 1.0.1
+
+Copyright © 2026 OkeUI
+
+Developed by Alex
+
+All Rights Reserved.
+
+----------------------------------------
+
+IMPORTANT – PLEASE READ CAREFULLY
+
+By installing, copying, or using PDFEx, you acknowledge that you have read, understood, and agreed to be bound by this Agreement.
+
+1. License Grant
+
+PDFEx is licensed, not sold.
+
+Subject to the terms of this Agreement, you may:
+
+• Install and use PDFEx free of charge on personal computers.
+• Use PDFEx for educational, academic, or technical learning purposes.
+• Use PDFEx within government agencies for non-profit governmental operations.
+• Use PDFEx within companies, organizations, or institutions solely for product evaluation, technical testing, training, or recruitment purposes (such as job interviews).
+
+Without prior written permission from the copyright holder, you may NOT:
+
+• Deploy PDFEx as part of any commercial operation, production environment, or business workflow.
+• Sell, lease, sublicense, or commercially distribute PDFEx.
+• Modify and redistribute PDFEx.
+• Remove, alter, or conceal any copyright, trademark, or proprietary notices.
+
+2. Intellectual Property
+
+All copyrights and intellectual property rights relating to PDFEx remain the exclusive property of OkeUI.
+
+This Agreement grants only a license to use the software and does not transfer ownership.
+
+3. Third-Party Components
+
+PDFEx may include third-party open-source software or third-party assets.
+
+Such components remain subject to their respective licenses.
+
+Please refer to the Third-Party Notices for more information.
+
+4. Disclaimer of Warranty
+
+PDFEx is provided "AS IS", without warranty of any kind.
+
+To the maximum extent permitted by applicable law, OkeUI disclaims all warranties, whether express or implied, including merchantability, fitness for a particular purpose, and non-infringement.
+
+5. Limitation of Liability
+
+To the maximum extent permitted by law, OkeUI shall not be liable for any direct, indirect, incidental, special, or consequential damages arising from the use of, or inability to use, PDFEx.
+
+Including but not limited to:
+
+• Loss of data
+• Business interruption
+• Loss of profits
+• Other commercial damages
+
+6. Termination
+
+This license shall terminate automatically if you fail to comply with this Agreement.
+
+Upon termination, you must cease all use of PDFEx and delete all installed and backup copies.
+
+7. Changes to this Agreement
+
+----------------------------------------
+
+OkeUI reserves the right to modify this Agreement and the licensing model for future versions of PDFEx at any time.
+
+Product: PDFEx
+
+Copyright © 2026 OkeUI
+
+Developed by Alex
+
+All Rights Reserved.
+
+----------------------------------------
