@@ -20,7 +20,7 @@ PDFEx 是一款專為 Windows 設計的桌面 PDF 工具，提供 PDF 合併、�
 - 支援頁碼範圍解析
 - 自動頁碼格式轉換
 
-## 文件轉換
+## 文件轉換（使用Office API）
 
 - 圖片 → PDF
 - Word → PDF
